@@ -12,7 +12,13 @@ extensions.
 Registry level extensions may be discovered with a standard GET as follows.
 
 ```HTTP
-    GET /v2/_ext/discover
+    GET /v2/_oci/ext/discover
+```
+
+```
+GET /oras/artifacts/v1/{repository}/manifests/{digest}/referrers
+
+/v2/_referrers_v1/
 ```
 
 Repository level extensions may be discovered with a standard GET as follows.
@@ -32,7 +38,7 @@ Content-Type: application/json
 {
     "extensions: [
         {
-            "name": "_<ns>/<ext>/<component>"
+            "name": "_<ns>/<ext>/<operation>"
         },
     ]    
 }
@@ -40,13 +46,17 @@ Content-Type: application/json
 
 ### *Extensions* Property Descriptions
 
-- **`extensions`** *array of extension objects with properties like `name`*
+- **`extensions`** *array of extension objects*, REQUIRED
 
-    This REQUIRED property contains a list of supported extension endpoints.
+  This property contains a list of supported extension endpoints.
 
-    The [relative URI]((https://tools.ietf.org/doc/html/rfc1808))
-    which MAY be constructed by replacing
-    the base discovery extension path,`_ext`.
+  The [relative URI]((https://tools.ietf.org/doc/html/rfc1808))
+  which MAY be constructed by replacing
+  the base discovery extension path,`_ext`.
+
+  - **`name`** *string*, REQUIRED
+
+    XXX
 
 ## Error Codes
 

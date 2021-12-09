@@ -10,11 +10,12 @@ be emulated for all extensions.
 
 ## Table
 
-_notice_: All new `./ext/ext-$ns-$name.md` docs MUST be added to this table.
+_notice_: All new `/ext/ext-$ns-$name.md` docs MUST be added to this table.
 
-| `$ns-$name`                  | Summary                                              |
+| `$ns-$name`              | Summary                                              |
 |:------------------------:|:----------------------------------------------------:|
-| [ext](./ext.md)          | Extensions discovering extensions on registry server |
+| [_oci](./_oci.md)        | Extensions discovering extensions on registry server |
+^^XXX cleanup this filename and path
 
 ## Name
 
@@ -47,7 +48,13 @@ can be access under a repository.
 GET /v2/<name>/_<ns>/<ext>/<component>[?<key>=<value>&...]
 ```
 
+TODO
+```
+GET /v2/vbatts/myapp/_oci/referrers/link_to?
+```
+
 ### Reserved Namespaces
+
 As of current, ```_oci``` and ```_ext``` are considered as reserved namespaces and cannot be used by other extensions.
 
 ## Filename
