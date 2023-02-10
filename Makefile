@@ -1,4 +1,4 @@
-EPOCH_TEST_COMMIT	:= 91d6d8466e68f1efff7977b63ad6f48e72245e05
+EPOCH_TEST_COMMIT	:= 10efb87
 CURRENT_COMMIT	:= $(shell git log --format="%H" -n 1)
 
 DOCKER	?= $(shell command -v docker 2>/dev/null)
